@@ -1,3 +1,4 @@
+//試し割ほうの素因数分解 素因数,指数のpairの配列で返す。O(√x)
 vector<pll> prifac(ll n){
     vector<pll> res;
     for(ll i=2;i<=n/i;++i){

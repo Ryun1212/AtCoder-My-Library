@@ -1,5 +1,6 @@
+//事前計算O(N)でnCrmodpをO(1)で計算できる
+//nが大きい時はsmall_rの方が使えるかも
 vl fact,invfact;
-
 void init_comb(ll n,ll mod){
     fact.resize(n+1);
     invfact.resize(n+1);

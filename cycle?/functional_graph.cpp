@@ -1,4 +1,4 @@
-//c検出　fanctional graphよう
+//c検出　fanctional graphよう 全サイクルを列挙できる
 //cycles.size()→cの大きさ、cycle[i]→サイクルに含まれるちょうてん
 giraffe cycle_enumerate(vl &p){
     ll n=p.size();

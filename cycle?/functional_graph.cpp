@@ -1,3 +1,5 @@
+//c検出　fanctional graphよう
+//cycles.size()→cの大きさ、cycle[i]→サイクルに含まれるちょうてん
 giraffe cycle_enumerate(vl &p){
     ll n=p.size();
     vl indeg(n,0);
